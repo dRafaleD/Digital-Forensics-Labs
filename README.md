@@ -64,6 +64,7 @@ The goal is to learn how digital evidence should be preserved, verified, examine
 - [Day 51 — Evidence Graph Reachability and Incomparability](labs/51-evidence-graph-reachability-and-incomparability/notes.md)
 - [Day 52 — Evidence Edge Provenance and Conflict Reports](labs/52-evidence-edge-provenance-and-conflict-reports/notes.md)
 - [Day 53 — Evidence Graph Transitive Conflict Review](labs/53-evidence-graph-transitive-conflict-review/notes.md)
+- [Day 54 — Timeline Constraint Removal and Audit](labs/54-timeline-constraint-removal-and-audit/notes.md)
 
 ## Learning path
 
@@ -151,6 +152,7 @@ Amaç; disk, dosya sistemi, bellek, ağ ve artifact analizine geçmeden önce di
 - [Gün 51 — Delil Grafiğinde Erişilebilirlik ve Karşılaştırılamayan Olaylar](labs/51-evidence-graph-reachability-and-incomparability/notes.tr.md)
 - [Gün 52 — Delil Grafiği Kenar Kaynakları ve Çelişki Raporları](labs/52-evidence-edge-provenance-and-conflict-reports/notes.tr.md)
 - [Gün 53 — Delil Grafiğinde Geçişli Çelişki İncelemesi](labs/53-evidence-graph-transitive-conflict-review/notes.tr.md)
+- [Gün 54 — Zaman Çizelgesi Kısıt Çıkarma ve Denetim](labs/54-timeline-constraint-removal-and-audit/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -178,5 +180,5 @@ Yalnızca size ait olan veya incelemek için açık izin aldığınız dosya, im
 
 ## Latest lab
 
-- **Day 53 — Evidence Graph Transitive Conflict Review**
-- [English notes](labs/53-evidence-graph-transitive-conflict-review/notes.md) · [Türkçe notlar](labs/53-evidence-graph-transitive-conflict-review/notes.tr.md) · [Exercise](labs/53-evidence-graph-transitive-conflict-review/graph_review.py)
+- **Day 54 — Timeline Constraint Removal and Audit**
+- [English notes](labs/54-timeline-constraint-removal-and-audit/notes.md) · [Türkçe notlar](labs/54-timeline-constraint-removal-and-audit/notes.tr.md) · [Exercise](labs/54-timeline-constraint-removal-and-audit/timeline.py) · [Regression tests](labs/54-timeline-constraint-removal-and-audit/test_lab.py)
