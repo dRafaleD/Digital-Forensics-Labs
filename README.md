@@ -66,6 +66,7 @@ The goal is to learn how digital evidence should be preserved, verified, examine
 - [Day 53 — Evidence Graph Transitive Conflict Review](labs/53-evidence-graph-transitive-conflict-review/notes.md)
 - [Day 54 — Timeline Constraint Removal and Audit](labs/54-timeline-constraint-removal-and-audit/notes.md)
 - [Day 55 — Timeline Redundant Constraint Review](labs/55-timeline-redundant-constraint-review/notes.md)
+- [Day 56 — Timeline Path Witnesses](labs/56-timeline-path-witnesses/notes.md)
 
 ## Learning path
 
@@ -155,6 +156,7 @@ Amaç; disk, dosya sistemi, bellek, ağ ve artifact analizine geçmeden önce di
 - [Gün 53 — Delil Grafiğinde Geçişli Çelişki İncelemesi](labs/53-evidence-graph-transitive-conflict-review/notes.tr.md)
 - [Gün 54 — Zaman Çizelgesi Kısıt Çıkarma ve Denetim](labs/54-timeline-constraint-removal-and-audit/notes.tr.md)
 - [Gün 55 — Zaman Çizelgesinde Artık Kısıt İncelemesi](labs/55-timeline-redundant-constraint-review/notes.tr.md)
+- [Gün 56 — Zaman Çizelgesinde Kanıt Yolları](labs/56-timeline-path-witnesses/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -182,5 +184,5 @@ Yalnızca size ait olan veya incelemek için açık izin aldığınız dosya, im
 
 ## Latest lab
 
-- **Day 55 — Timeline Redundant Constraint Review**
-- [English notes](labs/55-timeline-redundant-constraint-review/notes.md) · [Türkçe notlar](labs/55-timeline-redundant-constraint-review/notes.tr.md) · [Exercise](labs/55-timeline-redundant-constraint-review/lab.py) · [Regression tests](labs/55-timeline-redundant-constraint-review/test_lab.py)
+- **Day 56 — Timeline Path Witnesses**
+- [English notes](labs/56-timeline-path-witnesses/notes.md) · [Türkçe notlar](labs/56-timeline-path-witnesses/notes.tr.md) · [Exercise](labs/56-timeline-path-witnesses/lab.py) · [Regression tests](labs/56-timeline-path-witnesses/test_lab.py)
