@@ -67,6 +67,8 @@ The goal is to learn how digital evidence should be preserved, verified, examine
 - [Day 54 — Timeline Constraint Removal and Audit](labs/54-timeline-constraint-removal-and-audit/notes.md)
 - [Day 55 — Timeline Redundant Constraint Review](labs/55-timeline-redundant-constraint-review/notes.md)
 - [Day 56 — Timeline Path Witnesses](labs/56-timeline-path-witnesses/notes.md)
+- [Day 57 — Timeline Bidirectional Conflict Witnesses](labs/57-timeline-bidirectional-conflict-witnesses/notes.md)
+- [Day 58 — Timeline Constraint Source Exclusion](labs/58-timeline-constraint-source-exclusion/notes.md)
 
 ## Learning path
 
@@ -157,6 +159,8 @@ Amaç; disk, dosya sistemi, bellek, ağ ve artifact analizine geçmeden önce di
 - [Gün 54 — Zaman Çizelgesi Kısıt Çıkarma ve Denetim](labs/54-timeline-constraint-removal-and-audit/notes.tr.md)
 - [Gün 55 — Zaman Çizelgesinde Artık Kısıt İncelemesi](labs/55-timeline-redundant-constraint-review/notes.tr.md)
 - [Gün 56 — Zaman Çizelgesinde Kanıt Yolları](labs/56-timeline-path-witnesses/notes.tr.md)
+- [Gün 57 — Zaman çizelgesinde çift yönlü çelişki](labs/57-timeline-bidirectional-conflict-witnesses/notes.tr.md)
+- [Gün 58 — Kaynak hariç tutmalı zaman çizelgesi](labs/58-timeline-constraint-source-exclusion/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -184,5 +188,5 @@ Yalnızca size ait olan veya incelemek için açık izin aldığınız dosya, im
 
 ## Latest lab
 
-- **Day 56 — Timeline Path Witnesses**
-- [English notes](labs/56-timeline-path-witnesses/notes.md) · [Türkçe notlar](labs/56-timeline-path-witnesses/notes.tr.md) · [Exercise](labs/56-timeline-path-witnesses/lab.py) · [Regression tests](labs/56-timeline-path-witnesses/test_lab.py)
+- **Day 58 — Timeline Constraint Source Exclusion**
+- [English notes](labs/58-timeline-constraint-source-exclusion/notes.md) · [Türkçe notlar](labs/58-timeline-constraint-source-exclusion/notes.tr.md) · [Exercise and checks](labs/58-timeline-constraint-source-exclusion/lab.py)
